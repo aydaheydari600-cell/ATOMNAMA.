@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10172a">
+<meta name="description" content="اتم‌نما؛ سفری علمی و تعاملی به دنیای اتم‌ها، ذرات زیراتمی، جدول تناوبی، پیوندهای شیمیایی و فیزیک کوانتومی.">
+<title>اتم‌نما | سفری به جهان اتم‌ها</title>
+<style>
+:root{--bg:#0b1020;--panel:#131c32;--panel2:#182540;--ink:#eef4ff;--muted:#aab8d2;--cyan:#66e3dc;--blue:#8ba8ff;--gold:#ffd477;--line:#2b3a5b;--pink:#f39acb;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b3153 0,transparent 36%),radial-gradient(ellipse at 5% 30%,#16284a 0,transparent 30%),var(--bg);color:var(--ink);font-family:Tahoma,"Vazirmatn",Arial,sans-serif;line-height:1.9}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#0b1020eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff14}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:1.25rem;letter-spacing:-.5px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}.navlinks a{color:#d8e3f7}.menu{display:none;background:var(--panel2);border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px}
+.hero{padding:76px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;min-height:560px}.eyebrow{display:inline-block;color:var(--cyan);border:1px solid #66e3dc55;background:#66e3dc12;padding:5px 13px;border-radius:99px;font-size:.84rem}.hero h1{font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.25;margin:18px 0}.hero h1 em{font-style:normal;color:var(--cyan)}.hero p{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:11px 20px;border-radius:12px;font-weight:bold;border:1px solid var(--line);background:var(--panel2);color:var(--ink)}.btn.primary{background:linear-gradient(110deg,#5adbd1,#8ba8ff);color:#071322;border:0}.atom-stage{height:390px;display:grid;place-items:center;position:relative;overflow:hidden}.atom{width:280px;height:280px;position:relative;filter:drop-shadow(0 0 25px #66e3dc30)}.nucleus{position:absolute;width:62px;height:62px;left:calc(50% - 31px);top:calc(50% - 31px);border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff5b5,#ff9c6e 35%,#df5f85 75%);box-shadow:0 0 35px #ff8b9b99;z-index:3}.orbit{position:absolute;inset:36px 0;border:1.5px solid #66e3dcbb;border-radius:50%;transform:rotate(0deg)}.orbit.o2{transform:rotate(60deg);border-color:#8ba8ff}.orbit.o3{transform:rotate(-60deg);border-color:#f39acb}.electron{position:absolute;width:13px;height:13px;background:var(--cyan);border-radius:50%;box-shadow:0 0 16px var(--cyan);top:50%;left:0;transform:translate(-50%,-50%)}.orbit.o2 .electron{background:var(--blue);box-shadow:0 0 16px var(--blue)}.orbit.o3 .electron{background:var(--pink);box-shadow:0 0 16px var(--pink)}.atom-caption{position:absolute;bottom:15px;color:var(--muted);font-size:.8rem;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px auto 70px}.stat,.card,.sectionbox{background:linear-gradient(145deg,#17233c,#101a2e);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.stat{padding:18px;text-align:center}.stat b{display:block;color:var(--cyan);font-size:1.55rem}.stat small{color:var(--muted)}
+section{padding:54px 0;scroll-margin-top:85px}.section-head{max-width:760px;margin-bottom:26px}.section-head .kicker{color:var(--gold);font-size:.84rem}.section-head h2{font-size:clamp(1.7rem,3vw,2.5rem);margin:5px 0 10px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:21px}.card h3{margin:0 0 8px;color:#dffbf8;font-size:1.13rem}.card p{margin:0;color:var(--muted);font-size:.94rem}.icon{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#66e3dc18;color:var(--cyan);font-size:1.35rem;margin-bottom:12px}
+.callout{padding:19px 22px;border-right:4px solid var(--gold);background:#ffd47712;border-radius:12px;color:#f6e8c5;margin:22px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.sectionbox{padding:22px}.sectionbox h3{margin-top:0}.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:14px;background:#111b30}th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line)}th{background:#1b2a48;color:var(--cyan)}td{color:#d5e0f3}tr:last-child td{border-bottom:0}
+.timeline{display:grid;gap:12px}.step{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:16px;background:#131e34;border:1px solid var(--line);border-radius:15px}.num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#66e3dc20;color:var(--cyan);font-weight:bold}.step p{margin:3px 0 0;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.controls input,.controls select{background:#0d172b;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:170px}.ptable{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.element{border:1px solid var(--line);border-radius:11px;padding:9px;background:#14213a;min-height:85px;cursor:pointer;text-align:right;color:var(--ink);transition:.2s}.element:hover,.element:focus{transform:translateY(-3px);border-color:var(--cyan);outline:none}.element b{display:block;font-size:1.35rem;color:var(--cyan)}.element small{display:block;color:var(--muted);font-size:.72rem}.element .z{float:left;color:var(--gold);font-size:.72rem}
+.detail{margin-top:14px;padding:17px;border-radius:14px;background:#66e3dc10;border:1px solid #66e3dc55;min-height:80px;color:#dceaf8}
+.quizq{padding:18px;margin:12px 0;background:#131e34;border:1px solid var(--line);border-radius:14px}.quizq p{margin:0 0 10px;font-weight:bold}.quizq label{display:block;color:var(--muted);padding:4px 0;cursor:pointer}.quizq input{accent-color:var(--cyan)}#quizResult{font-weight:bold;color:var(--gold);margin-top:12px}
+footer{margin-top:50px;border-top:1px solid var(--line);padding:35px 0 45px;color:var(--muted)}footer strong{color:var(--ink)}.sources{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.backtop{position:fixed;bottom:18px;left:18px;background:var(--cyan);color:#081426;border:0;border-radius:50%;width:43px;height:43px;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:48px;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.atom-stage{height:320px}.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.ptable{grid-template-columns:repeat(4,1fr)}.navlinks{display:none;position:absolute;top:72px;right:0;left:0;background:#0b1020;padding:16px 4%;border-bottom:1px solid var(--line)}.navlinks.open{display:flex;flex-direction:column}.menu{display:block}}
+@media(max-width:560px){.grid,.two{grid-template-columns:1fr}.ptable{grid-template-columns:repeat(3,1fr)}.hero{min-height:unset}.atom{transform:scale(.85)}.stats{gap:9px}.stat{padding:13px 7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">اتم‌<span>نما</span></a>
+<button class="menu" id="menuBtn" aria-label="باز کردن منو">☰</button>
+<nav class="navlinks" id="navlinks">
+<a href="#basics">اتم چیست؟</a><a href="#parts">اجزای اتم</a><a href="#history">تاریخچه</a><a href="#periodic">جدول تناوبی</a><a href="#bonds">پیوندها</a><a href="#quantum">کوانتوم</a><a href="#quiz">آزمون</a>
+</nav></div></header>
+<main id="home">
+<div class="wrap hero">
+<div><span class="eyebrow">از کوچک‌ترین سازه‌ها تا جهان بزرگ</span>
+<h1>به دنیای شگفت‌انگیز <em>اتم‌ها</em> خوش آمدی</h1>
+<p>همه‌چیز از اتم‌ها ساخته شده است؛ از هوایی که تنفس می‌کنیم تا ستاره‌هایی که در آسمان می‌درخشند. در این سفر، ساختار اتم، ذرات زیراتمی، جدول تناوبی، پیوندهای شیمیایی و ایده‌های بنیادین فیزیک کوانتومی را ساده و دقیق می‌آموزی.</p>
+<div class="actions"><a class="btn primary" href="#basics">شروع کاوش ←</a><a class="btn" href="#periodic">دیدن جدول تناوبی</a></div></div>
+<div class="atom-stage" aria-label="تصویر تزئینی یک مدل ساده‌شده از اتم"><div class="atom"><div class="orbit"><i class="electron"></i></div><div class="orbit o2"><i class="electron"></i></div><div class="orbit o3"><i class="electron"></i></div><div class="nucleus"></div></div><div class="atom-caption">نمایش نمادین اتم؛ نه نقشه‌ای با مقیاس واقعی</div></div>
+</div>
+<div class="wrap stats">
+<div class="stat"><b>۱</b><small>عدد اتمی هیدروژن</small></div><div class="stat"><b>۱۱۸</b><small>عنصر شناخته‌شده</small></div><div class="stat"><b>۳</b><small>ذرهٔ اصلی در مدل مقدماتی اتم</small></div><div class="stat"><b>۱۰⁻¹⁰ m</b><small>مرتبهٔ اندازهٔ اتم</small></div>
+</div>
+
+<section id="basics"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۱ · نقطهٔ شروع</span><h2>اتم چیست؟</h2><p>اتم کوچک‌ترین واحد یک عنصر شیمیایی است که ویژگی‌های شیمیایی آن عنصر را حفظ می‌کند. مواد معمولی از اتم‌ها و آرایش‌های گوناگون آن‌ها ساخته شده‌اند.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">⚛</div><h3>واحد سازندهٔ ماده</h3><p>یک قطعه مس، قطره آب یا دانه‌ای نمک را می‌توان در مقیاس بسیار ریز بررسی کرد. در این مقیاس با اتم‌ها و مولکول‌ها روبه‌رو می‌شویم.</p></article>
+<article class="card"><div class="icon">🔬</div><h3>بسیار کوچک، اما واقعی</h3><p>قطر یک اتم معمولی در حدود یک‌دهم نانومتر است. نانومتر یک‌میلیاردم متر است؛ بنابراین اتم‌ها با چشم غیرمسلح دیده نمی‌شوند.</p></article>
+<article class="card"><div class="icon">🧩</div><h3>عنصر را چه چیزی تعیین می‌کند؟</h3><p>تعداد پروتون‌های هسته، هویت عنصر را مشخص می‌کند. هر اتم با ۶ پروتون، کربن است؛ هر اتم با ۸ پروتون، اکسیژن.</p></article>
+</div>
+<div class="callout"><strong>نکتهٔ مهم:</strong> اتم‌ها معمولاً به شکل کره‌های رنگیِ دارای مدارهای مشخصی که در تصویرهای ساده می‌بینیم نیستند. آن تصویرها برای آموزش‌اند؛ توصیف دقیق الکترون‌ها به مکانیک کوانتومی نیاز دارد.</div>
+</div></section>
+
+<section id="parts"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۲ · ساختار اتم</span><h2>اتم از چه بخش‌هایی تشکیل شده است؟</h2><p>در مدل مقدماتی، اتم از هسته‌ای بسیار کوچک و متراکم و ناحیه‌ای پیرامون آن تشکیل می‌شود که الکترون‌ها در آن حضور دارند.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">＋</div><h3>پروتون</h3><p>ذره‌ای با بار الکتریکی مثبت که در هسته قرار دارد. تعداد پروتون‌ها عدد اتمی را تعیین می‌کند.</p></article>
+<article class="card"><div class="icon">○</div><h3>نوترون</h3><p>ذره‌ای بدون بار الکتریکی که همراه پروتون‌ها در هسته است. تعداد نوترون‌ها می‌تواند در اتم‌های یک عنصر متفاوت باشد.</p></article>
+<article class="card"><div class="icon">−</div><h3>الکترون</h3><p>ذره‌ای با بار منفی که در ناحیهٔ پیرامون هسته توصیف می‌شود. رفتار آن در اتم با قوانین کوانتومی توضیح داده می‌شود.</p></article>
+</div>
+<div class="sectionbox" style="margin-top:18px"><h3>مقایسهٔ سه ذره</h3><div style="overflow-x:auto"><table><thead><tr><th>ذره</th><th>بار نسبی</th><th>جرم تقریبی نسبی</th><th>جایگاه</th></tr></thead><tbody>
+<tr><td>پروتون</td><td>۱+</td><td>۱</td><td>هسته</td></tr><tr><td>نوترون</td><td>۰</td><td>۱</td><td>هسته</td></tr><tr><td>الکترون</td><td>۱−</td><td>حدود ۱/۱۸۳۶</td><td>ناحیهٔ الکترونی</td></tr>
+</tbody></table></div><p class="muted">جرم‌ها تقریبی و بر حسب واحد جرم اتمیِ نسبی بیان شده‌اند.</p></div>
+</div></section>
+
+<section id="isotopes"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۳ · تنوع اتم‌ها</span><h2>عدد اتمی، عدد جرمی و ایزوتوپ</h2><p>برای توصیف یک اتم، دانستن تعداد پروتون‌ها و نوترون‌ها اهمیت دارد.</p></div>
+<div class="two">
+<div class="sectionbox"><h3>عدد اتمی (Z)</h3><p class="muted">برابر تعداد پروتون‌های هسته است و نوع عنصر را تعیین می‌کند. در اتم خنثی، تعداد الکترون‌ها نیز با تعداد پروتون‌ها برابر است.</p><h3>عدد جرمی (A)</h3><p class="muted">مجموع تعداد پروتون‌ها و نوترون‌ها در هسته است.</p><div class="callout">تعداد نوترون‌ها = عدد جرمی − عدد اتمی</div></div>
+<div class="sectionbox"><h3>ایزوتوپ چیست؟</h3><p class="muted">ایزوتوپ‌های یک عنصر تعداد پروتون یکسان، اما تعداد نوترون متفاوت دارند. برای نمونه، کربن-۱۲ و کربن-۱۴ هر دو ۶ پروتون دارند، ولی تعداد نوترون‌هایشان متفاوت است.</p><p class="muted">برخی ایزوتوپ‌ها پایدارند و برخی ناپایدارند و ممکن است با گذشت زمان واپاشی پرتوزا داشته باشند.</p></div>
+</div></div></section>
+
+<section id="history"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۴ · مسیر شناخت</span><h2>چگونه مدل اتمی شکل گرفت؟</h2><p>تصویر علمی ما از اتم یک‌باره ساخته نشد؛ با آزمایش‌ها و اصلاح ایده‌های پیشین تغییر کرد.</p></div>
+<div class="timeline">
+<div class="step"><div class="num">۱</div><div><strong>اندیشهٔ باستانی</strong><p>فیلسوفانی مانند دموکریتوس پیشنهاد کردند ماده از ذرات بسیار ریزی تشکیل شده است؛ این ایده هنوز نظریهٔ تجربیِ اتمی نبود.</p></div></div>
+<div class="step"><div class="num">۲</div><div><strong>جان دالتون · اوایل قرن نوزدهم</strong><p>نظریه‌ای علمی بر پایهٔ قوانین شیمی ارائه کرد که اتم‌ها را واحدهای سازندهٔ عناصر می‌دانست.</p></div></div>
+<div class="step"><div class="num">۳</div><div><strong>جی. جی. تامسون · ۱۸۹۷ به بعد</strong><p>با مطالعهٔ پرتوهای کاتدی، الکترون را شناسایی کرد و نشان داد اتم بخش‌های کوچک‌تری دارد.</p></div></div>
+<div class="step"><div class="num">۴</div><div><strong>ارنست رادرفورد · ۱۹۱۱</strong><p>نتایج آزمایش پراکندگی ذرات آلفا به مدل هسته‌ای انجامید: بیشتر حجم اتم فضای خالی است و بار مثبت در ناحیه‌ای کوچک متمرکز است.</p></div></div>
+<div class="step"><div class="num">۵</div><div><strong>نیلز بور · ۱۹۱۳</strong><p>مدلی با ترازهای انرژی گسسته برای توضیح طیف هیدروژن پیشنهاد کرد؛ این مدل برای همهٔ اتم‌ها کافی نیست.</p></div></div>
+<div class="step"><div class="num">۶</div><div><strong>مدل کوانتومی نوین</strong><p>با پیشرفت مکانیک کوانتومی، الکترون‌ها با حالت‌ها و اوربیتال‌ها توصیف شدند، نه مسیرهای کلاسیکیِ دقیق و سیاره‌مانند.</p></div></div>
+</div></div></section>
+
+<section id="periodic"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۵ · نقشهٔ عناصر</span><h2>جدول تناوبی عناصر</h2><p>جدول تناوبی عناصر را بر اساس عدد اتمی مرتب می‌کند. روی هر خانه بزن تا اطلاعات کوتاهی دربارهٔ آن عنصر ببینی.</p></div>
+<div class="controls"><input id="elementSearch" type="search" placeholder="جست‌وجوی نام یا نماد عنصر…" aria-label="جست‌وجوی عنصر"><select id="groupFilter" aria-label="فیلتر گروه"><option value="all">همهٔ گروه‌ها</option><option value="nonmetal">نافلزها</option><option value="noble">گازهای نجیب</option><option value="alkali">فلزهای قلیایی</option><option value="metalloid">شبه‌فلزها</option><option value="other">سایر عناصر</option></select></div>
+<div class="ptable" id="ptable"></div><div class="detail" id="elementDetail" aria-live="polite">برای دیدن اطلاعات، یکی از عناصر را انتخاب کن.</div>
+<p class="muted">این نمایش آموزشی، ۳۰ عنصر نخست را نشان می‌دهد و جایگاه‌های آن‌ها را به‌صورت فشرده مرتب کرده است؛ جدول کامل تناوبی ۱۱۸ عنصر دارد.</p>
+</div></section>
+
+<section id="bonds"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۶ · کنار هم قرار گرفتن اتم‌ها</span><h2>پیوندهای شیمیایی</h2><p>اتم‌ها می‌توانند با برهم‌کنش الکترون‌های خود به یکدیگر متصل شوند و مولکول‌ها یا ساختارهای بزرگ‌تری بسازند.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">↔</div><h3>پیوند یونی</h3><p>معمولاً با انتقال الکترون و جاذبهٔ الکتریکی میان یون‌های مثبت و منفی شکل می‌گیرد؛ مانند ساختار یونی سدیم کلرید.</p></article>
+<article class="card"><div class="icon">∞</div><h3>پیوند کووالانسی</h3><p>اتم‌ها یک یا چند جفت الکترون را به اشتراک می‌گذارند؛ پیوندهای درون مولکول آب نمونه‌ای از آن هستند.</p></article>
+<article class="card"><div class="icon">▦</div><h3>پیوند فلزی</h3><p>در فلزها، الکترون‌های ظرفیت در ساختاری گسترده‌تر و مشترک حضور دارند و به توضیح رسانایی و شکل‌پذیری فلزها کمک می‌کنند.</p></article>
+</div><div class="callout">پیوند شیمیایی با نیروی هسته‌ای که پروتون‌ها و نوترون‌ها را در هسته کنار هم نگه می‌دارد، یکسان نیست.</div>
+</div></section>
+
+<section id="quantum"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۷ · فراتر از تصویرهای ساده</span><h2>اتم در نگاه فیزیک کوانتومی</h2><p>در مقیاس اتمی، طبیعت با قوانین مکانیک کوانتومی رفتار می‌کند؛ قوانینی که با شهود روزمره تفاوت دارند.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">☁</div><h3>اوربیتال</h3><p>اوربیتال توصیفی ریاضی از حالت کوانتومی الکترون است. شکل‌های آشنای s و p و d نمایش‌هایی از توزیع احتمال‌اند، نه مسیر حرکت قطعی.</p></article>
+<article class="card"><div class="icon">↯</div><h3>تراز انرژی</h3><p>انرژی الکترون در اتم مقادیر مجاز و گسسته دارد. با جذب یا گسیل فوتون، الکترون می‌تواند میان ترازها گذار کند.</p></article>
+<article class="card"><div class="icon">〰</div><h3>طبیعت موجی و ذره‌ای</h3><p>ذرات کوانتومی ویژگی‌هایی دارند که در آزمایش‌های مختلف به صورت موجی یا ذره‌ای آشکار می‌شود؛ این رفتار را دوگانگی موج-ذره می‌نامند.</p></article>
+</div>
+<div class="sectionbox" style="margin-top:18px"><h3>آیا الکترون مثل سیاره دور هسته می‌چرخد؟</h3><p class="muted">نه، دست‌کم نه به معنای دقیق کلاسیکی. مدل سیاره‌ای برای شروع یادگیری مفید است، اما در مدل کوانتومی نمی‌توان برای الکترون یک مدار دقیق و همیشگی مانند مدار سیاره تعیین کرد. به‌جای آن از تابع موج و احتمال یافتن الکترون در ناحیه‌های مختلف استفاده می‌شود.</p></div>
+</div></section>
+
+<section id="applications"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۸ · علم در زندگی</span><h2>چرا شناخت اتم‌ها مهم است؟</h2><p>فهم ساختار ماده پایهٔ بسیاری از فناوری‌ها و شاخه‌های علمی است.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">💡</div><h3>الکترونیک و نیمه‌رساناها</h3><p>رفتار الکترون‌ها در مواد، اساس ساخت تراشه‌ها، حسگرها، LEDها و بسیاری از ابزارهای دیجیتال است.</p></article>
+<article class="card"><div class="icon">🧪</div><h3>شیمی و مواد</h3><p>آرایش الکترون‌ها و نوع پیوندها به دانشمندان کمک می‌کند ویژگی مواد و واکنش‌های شیمیایی را توضیح دهند.</p></article>
+<article class="card"><div class="icon">☀</div><h3>نور و طیف‌سنجی</h3><p>اتم‌ها نور را در طول‌موج‌های ویژه جذب یا گسیل می‌کنند. این الگوها مانند اثر انگشت به شناسایی عناصر کمک می‌کنند.</p></article>
+<article class="card"><div class="icon">🏥</div><h3>پزشکی و تصویربرداری</h3><p>دانش هسته‌ای و فیزیک اتمی در برخی روش‌های تصویربرداری، تشخیص و درمان پزشکی کاربرد دارد.</p></article>
+<article class="card"><div class="icon">🌌</div><h3>ستاره‌شناسی</h3><p>با بررسی نور ستاره‌ها می‌توان دربارهٔ ترکیب شیمیایی، دما و شرایط آن‌ها اطلاعات به دست آورد.</p></article>
+<article class="card"><div class="icon">🔋</div><h3>انرژی</h3><p>شناخت ساختار اتمی در توضیح باتری‌ها، سلول‌های خورشیدی و فرایندهای هسته‌ای نقش دارد.</p></article>
+</div></div></section>
+
+<section id="myths"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۰۹ · برداشت درست علمی</span><h2>باور یا واقعیت؟</h2></div>
+<div class="two">
+<div class="sectionbox"><h3>«بیشتر حجم اتم فضای خالی است.»</h3><p class="muted">در توصیف کلاسیکیِ اندازهٔ هسته در مقایسه با اندازهٔ اتم، بله؛ هسته بسیار کوچک است. اما «خالی» به معنی نبود میدان‌ها و رفتارهای کوانتومی نیست.</p></div>
+<div class="sectionbox"><h3>«همهٔ اتم‌های یک عنصر جرم یکسان دارند.»</h3><p class="muted">نادرست است. ایزوتوپ‌های یک عنصر تعداد نوترون متفاوت و در نتیجه جرم‌های متفاوت دارند.</p></div>
+<div class="sectionbox"><h3>«اتم‌ها تجزیه‌ناپذیرند.»</h3><p class="muted">نادرست است. اتم از هسته و الکترون تشکیل شده و هسته نیز ساختار درونی دارد. اتم‌ها در واکنش‌های هسته‌ای می‌توانند تغییر کنند.</p></div>
+<div class="sectionbox"><h3>«اتم خنثی بار ندارد.»</h3><p class="muted">بار خالص آن صفر است، چون بارهای مثبت پروتون‌ها و بارهای منفی الکترون‌ها همدیگر را خنثی می‌کنند؛ ذرات باردار درون اتم همچنان وجود دارند.</p></div>
+</div></div></section>
+
+<section id="quiz"><div class="wrap"><div class="section-head"><span class="kicker">بخش ۱۰ · خودآزمایی</span><h2>دانسته‌هایت را امتحان کن</h2><p>پاسخ درست را انتخاب کن و در پایان نتیجه را ببین.</p></div>
+<form id="quizForm">
+<div class="quizq"><p>۱. چه چیزی نوع عنصر را تعیین می‌کند؟</p><label><input type="radio" name="q1" value="a"> تعداد نوترون‌ها</label><label><input type="radio" name="q1" value="b"> تعداد پروتون‌ها</label><label><input type="radio" name="q1" value="c"> تعداد مولکول‌ها</label></div>
+<div class="quizq"><p>۲. کدام ذره بار الکتریکی منفی دارد؟</p><label><input type="radio" name="q2" value="a"> پروتون</label><label><input type="radio" name="q2" value="b"> نوترون</label><label><input type="radio" name="q2" value="c"> الکترون</label></div>
+<div class="quizq"><p>۳. ایزوتوپ‌های یک عنصر در چه چیزی تفاوت دارند؟</p><label><input type="radio" name="q3" value="a"> تعداد پروتون</label><label><input type="radio" name="q3" value="b"> تعداد نوترون</label><label><input type="radio" name="q3" value="c"> نام عنصر</label></div>
+<div class="quizq"><p>۴. در مدل کوانتومی، اوربیتال چه چیزی را توصیف می‌کند؟</p><label><input type="radio" name="q4" value="a"> مسیر دقیق و قطعی الکترون</label><label><input type="radio" name="q4" value="b"> حالت کوانتومی و توزیع احتمال الکترون</label><label><input type="radio" name="q4" value="c"> محل قرارگیری نوترون</label></div>
+<div class="quizq"><p>۵. کدام پیوند معمولاً با به‌اشتراک‌گذاری جفت الکترون شکل می‌گیرد؟</p><label><input type="radio" name="q5" value="a"> کووالانسی</label><label><input type="radio" name="q5" value="b"> یونی</label><label><input type="radio" name="q5" value="c"> گرانشی</label></div>
+<button class="btn primary" type="submit">بررسی پاسخ‌ها</button><button class="btn" type="reset">شروع دوباره</button><div id="quizResult" aria-live="polite"></div>
+</form></div></section>
+
+<section id="glossary"><div class="wrap"><div class="section-head"><span class="kicker">واژه‌نامه</span><h2>اصطلاحات کلیدی</h2></div>
+<div class="grid">
+<article class="card"><h3>عنصر</h3><p>ماده‌ای که اتم‌های آن تعداد پروتون یکسان دارند.</p></article>
+<article class="card"><h3>یون</h3><p>اتم یا گروهی از اتم‌ها که به دلیل از دست دادن یا گرفتن الکترون، بار خالص دارد.</p></article>
+<article class="card"><h3>مولکول</h3><p>گروهی از اتم‌ها که با پیوندهای شیمیایی به هم متصل‌اند.</p></article>
+<article class="card"><h3>هسته</h3><p>بخش مرکزی اتم که پروتون‌ها و نوترون‌ها در آن قرار دارند.</p></article>
+<article class="card"><h3>فوتون</h3><p>کوانتوم میدان الکترومغناطیسی؛ ذرهٔ نور در توصیف کوانتومی.</p></article>
+<article class="card"><h3>پرتوزایی</h3><p>فرایندی که در آن هستهٔ ناپایدار با گسیل تابش یا ذرات تغییر می‌کند.</p></article>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>اتم‌نما | سفری به جهان اتم‌ها</strong><p>یک دانشنامهٔ آموزشی برای آشنایی روشن، دقیق و مرحله‌به‌مرحله با ساختار ماده.</p><p>طراح و سازنده: <strong>آیدا حیدری رامشه</strong></p><p>مطالعهٔ بیشتر از منابع علمی معتبر:</p>
+<div class="sources"><a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener">IUPAC · جدول تناوبی</a><a href="https://www.nist.gov/pml/atomic-spectra-database" target="_blank" rel="noopener">NIST · طیف‌های اتمی</a><a href="https://www.iaea.org/" target="_blank" rel="noopener">IAEA · علوم هسته‌ای</a><a href="https://www.britannica.com/science/atom" target="_blank" rel="noopener">Encyclopaedia Britannica · Atom</a></div>
+<p style="font-size:.8rem;margin-top:20px">یادآوری: تصویر اتم در بالای صفحه صرفاً نمادین است و مقیاس یا مسیر واقعی ذرات را نشان نمی‌دهد.</p></div></footer>
+<button class="backtop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="بازگشت به بالا">↑</button>
+<script>
+const elements=[
+[1,"H","هیدروژن","نافلز","سبک‌ترین عنصر؛ در آب و بسیاری از ستاره‌ها فراوان است.","nonmetal"],
+[2,"He","هلیم","گاز نجیب","گازی بسیار کم‌واکنش که در بادکنک‌های ویژه و کاربردهای علمی استفاده می‌شود.","noble"],
+[3,"Li","لیتیم","فلز قلیایی","فلزی سبک که در باتری‌های قابل شارژ کاربرد مهمی دارد.","alkali"],
+[4,"Be","بریلیم","فلز قلیایی خاکی","فلزی سبک و سخت؛ کاربردهای تخصصی صنعتی دارد.","other"],
+[5,"B","بور","شبه‌فلز","در شیشه‌های مقاوم به گرما و مواد گوناگون کاربرد دارد.","metalloid"],
+[6,"C","کربن","نافلز","عنصر بنیادین شیمی آلی و سازندهٔ ساختارهایی مانند گرافیت و الماس.","nonmetal"],
+[7,"N","نیتروژن","نافلز","بخش عمدهٔ هوای زمین را تشکیل می‌دهد و در پروتئین‌ها حضور دارد.","nonmetal"],
+[8,"O","اکسیژن","نافلز","برای تنفس بسیاری از جانداران ضروری است و در آب وجود دارد.","nonmetal"],
+[9,"F","فلوئور","نافلز","بسیار واکنش‌پذیر است؛ ترکیبات آن کاربردهای گوناگون دارند.","nonmetal"],
+[10,"Ne","نئون","گاز نجیب","گازی کم‌واکنش که در برخی لامپ‌های تخلیهٔ الکتریکی به کار می‌رود.","noble"],
+[11,"Na","سدیم","فلز قلیایی","در ترکیب نمک خوراکی وجود دارد و به صورت خالص بسیار واکنش‌پذیر است.","alkali"],
+[12,"Mg","منیزیم","فلز قلیایی خاکی","فلزی سبک و عنصری ضروری برای بدن و گیاهان است.","other"],
+[13,"Al","آلومینیوم","فلز پس‌واسطه","فلزی سبک و پرکاربرد در حمل‌ونقل و بسته‌بندی.","other"],
+[14,"Si","سیلیسیم","شبه‌فلز","ماده‌ای کلیدی در ساخت تراشه‌ها و سلول‌های خورشیدی.","metalloid"],
+[15,"P","فسفر","نافلز","در DNA، RNA و مولکول‌های انتقال انرژی سلولی وجود دارد.","nonmetal"],
+[16,"S","گوگرد","نافلز","در برخی پروتئین‌ها و کانی‌ها حضور دارد.","nonmetal"],
+[17,"Cl","کلر","نافلز","ترکیبات آن در گندزدایی آب و ساخت مواد شیمیایی کاربرد دارند.","nonmetal"],
+[18,"Ar","آرگون","گاز نجیب","گازی کم‌واکنش که برای ایجاد محیط محافظ در جوشکاری استفاده می‌شود.","noble"],
+[19,"K","پتاسیم","فلز قلیایی","عنصری مهم برای عملکرد سلول‌های بدن و پیام‌رسانی عصبی.","alkali"],
+[20,"Ca","کلسیم","فلز قلیایی خاکی","در استخوان‌ها و دندان‌ها و بسیاری فرایندهای زیستی نقش دارد.","other"],
+[21,"Sc","اسکاندیم","فلز واسطه","فلزی نسبتاً کمیاب که در برخی آلیاژهای سبک استفاده می‌شود.","other"],
+[22,"Ti","تیتانیوم","فلز واسطه","فلزی مقاوم و سبک؛ در هوافضا و برخی ابزارهای پزشکی کاربرد دارد.","other"],
+[23,"V","وانادیم","فلز واسطه","در ساخت بعضی آلیاژهای مقاوم به کار می‌رود.","other"],
+[24,"Cr","کروم","فلز واسطه","در فولاد زنگ‌نزن و پوشش‌های مقاوم کاربرد دارد.","other"],
+[25,"Mn","منگنز","فلز واسطه","در تولید فولاد و عملکرد آنزیم‌های زیستی اهمیت دارد.","other"],
+[26,"Fe","آهن","فلز واسطه","در فولادسازی و در هموگلوبین خون نقش مهمی دارد.","other"],
+[27,"Co","کبالت","فلز واسطه","در برخی آلیاژها و باتری‌ها کاربرد دارد و در ویتامین B12 حضور دارد.","other"],
+[28,"Ni","نیکل","فلز واسطه","در آلیاژها، پوشش‌دهی و برخی باتری‌ها استفاده می‌شود.","other"],
+[29,"Cu","مس","فلز واسطه","رسانای خوب برق و گرما؛ در سیم‌کشی کاربرد گسترده دارد.","other"],
+[30,"Zn","روی","فلز واسطه","برای عملکرد طبیعی بدن ضروری است و برای محافظت از فولاد به کار می‌رود.","other"]
+];
+const ptable=document.getElementById('ptable'), detail=document.getElementById('elementDetail');
+function renderElements(){
+ const q=document.getElementById('elementSearch').value.trim().toLowerCase();
+ const g=document.getElementById('groupFilter').value;
+ ptable.innerHTML='';
+ elements.filter(e=>(g==='all'||e[5]===g)&&(!q||e[1].toLowerCase().includes(q)||e[2].includes(q)||String(e[0])===q)).forEach(e=>{
+  const b=document.createElement('button');b.className='element';b.type='button';
+  b.innerHTML=`<span class="z">${e[0]}</span><b>${e[1]}</b><small>${e[2]}</small>`;
+  b.addEventListener('click',()=>{detail.innerHTML=`<strong>${e[2]} (${e[1]}) · عدد اتمی ${e[0]}</strong><br><span class="muted">${e[3]} — ${e[4]}</span>`;});
+  ptable.appendChild(b);
+ });
+ if(!ptable.children.length)ptable.innerHTML='<p class="muted">عنصری با این جست‌وجو پیدا نشد.</p>';
+}
+document.getElementById('elementSearch').addEventListener('input',renderElements);
+document.getElementById('groupFilter').addEventListener('change',renderElements);
+renderElements();
+document.getElementById('quizForm').addEventListener('submit',e=>{
+ e.preventDefault();const answers={q1:'b',q2:'c',q3:'b',q4:'b',q5:'a'};let score=0;
+ for(const [k,v] of Object.entries(answers)){if(document.querySelector(`input[name="${k}"]:checked`)?.value===v)score++;}
+ document.getElementById('quizResult').textContent=`نتیجه: ${score} از ۵ پاسخ درست. ${score===5?'عالی! همهٔ پاسخ‌ها درست بود.':score>=3?'آفرین! با مرور بخش‌ها می‌توانی کامل‌تر یاد بگیری.':'اشکالی ندارد؛ بخش‌های آموزشی را مرور کن و دوباره امتحان بده.'}`;
+});
+document.getElementById('quizForm').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body></html>
